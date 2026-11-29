@@ -1148,7 +1148,7 @@ const moneyOff=(p,x)=>{const o=oldOf(p,x.t);return o&&x.v!=null&&o>x.v?`<s>S/ ${
 function photoBlock(p,t){
   if(!p.photos.length)return`<div class="ph ph-empty">${pawSvg}<a href="${p.col.url}" target="_blank" rel="noopener">Ver foto en el catálogo</a></div>`;
   const st=startPhoto(p,t);const dots=p.photos.length>1?`<div class="dots">${p.photos.map((_,k)=>`<i class="${k===st?"on":""}"></i>`).join("")}</div>`:"";
-  return`${(()=>"")()}<button type="button" class="ph" data-k="${startPhoto(p,t)}" aria-label="${p.photos.length>1?"Ver otra foto de "+p.name:"Foto de "+p.name}"><img src="${IMG[p.photos[startPhoto(p,t)]]}" alt="${p.name}" loading="lazy">${dots}<span class="cap"${capOf(p,p.photos[startPhoto(p,t)])?"":" hidden"}>${capOf(p,p.photos[startPhoto(p,t)])}</span>${isOffer(p)?'<span class="ofr">🖤 BLACK FRIDAY</span>':""}</button>`;
+  return`${(()=>"")()}<button type="button" class="ph" data-k="${startPhoto(p,t)}" aria-label="${p.photos.length>1?"Ver otra foto de "+p.name:"Foto de "+p.name}"><img src="${IMG[p.photos[startPhoto(p,t)]]}" alt="${p.name}" loading="lazy">${dots}<span class="cap"${capOf(p,p.photos[startPhoto(p,t)])?"":" hidden"}>${capOf(p,p.photos[startPhoto(p,t)])}</span>${isOffer(p)?'<span class="ofr">🎁 CIERRE DE OFERTAS</span>':""}</button>`;
 }
 
 function render(){
